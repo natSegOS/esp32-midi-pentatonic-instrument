@@ -29,7 +29,7 @@ Button press
 
 This project started as the simple "light an LED" electronics project. In order to make it my own I decided to make something interactive and since I've been learning guitar recently I thought making a simple musical interface would be fun! After building it for the first time I did not constrain transitions which led to wild behavior and so I enforced discrete note transitions rather than allowing direct continuous-to-discrete mapping of the time between presses to a note.
 
-That led me to starting a small study of noisy timing input. Human tap timing is variable, but the system must still make a discrete note transition at every step. That means smal timing differences can matter a lot when the input is close to a decision boundary.
+That led me to starting a small study of noisy timing input. Human tap timing is variable, but the system must still make a discrete note transition at every step. That means small timing differences can matter a lot when the input is close to a decision boundary.
 
 ## Key result
 
